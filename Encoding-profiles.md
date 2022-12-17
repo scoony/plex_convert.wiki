@@ -23,5 +23,5 @@
 - convert audio tracks AAC (7.1 max)
 
 ## AV1-Default
-- keep resolution
+- 1080 max
 - convert audio tracks AAC (7.1 max)
